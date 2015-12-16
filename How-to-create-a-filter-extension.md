@@ -9,28 +9,26 @@ Each of the methods, receive the corresponding object, that is, OutlineMethod, O
 The example bellow will clarify some aspects of how this works:
 
 
-`public class Example implements OutlineFilter{
+`public class Example implements OutlineFilter{`
+	`@Override`
+	`public boolean showMethodFilter(OutlineMethod om) {`
+		`if(om.isConstructor())`
+			`return false;`
+		`return true;`
+	`}`
 
-	@Override
-	public boolean showMethodFilter(OutlineMethod om) {
-		if(om.isConstructor())
-			return false;
-		return true;
-	}
+	`@Override`
+	`public boolean showFieldFilter(OutlineField of) {`
+		`if(of.isStatic())`
+			`return false;`
+		`return false;`
+	`}`
 
-	@Override
-	public boolean showFieldFilter(OutlineField of) {
-		if(of.isStatic())
-			return false;
-		return false;
-	}
-
-	@Override
-	public boolean showClassFilter(OutlineClass oc) {
-		return true;
-	}
-	
-}`
+	`@Override`
+	`public boolean showClassFilter(OutlineClass oc) {`
+		`return true;`
+	`}	`
+`}`
 
 
 In this class, named “Example”, the first method implemented is “showMethodFilter”. In this example, the goal is to show every method in the outline, except for the constructor(s). For that purpose if the argument returns true on the condition “om.isConstructor()”, then the method returns false (such method won’t appear in the outline), and true otherwise.
