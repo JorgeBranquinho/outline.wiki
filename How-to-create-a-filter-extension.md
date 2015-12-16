@@ -9,7 +9,7 @@ Each of the methods, receive the corresponding object, that is, OutlineMethod, O
 The example bellow will clarify some aspects of how this works:
 
 
-public class Example implements OutlineFilter{
+`public class Example implements OutlineFilter{
 
 	@Override
 	public boolean showMethodFilter(OutlineMethod om) {
@@ -30,7 +30,9 @@ public class Example implements OutlineFilter{
 		return true;
 	}
 	
-}
+}`
+
+
 In this class, named “Example”, the first method implemented is “showMethodFilter”. In this example, the goal is to show every method in the outline, except for the constructor(s). For that purpose if the argument returns true on the condition “om.isConstructor()”, then the method returns false (such method won’t appear in the outline), and true otherwise.
 
 The second method has a similar behaviour checking if the field is static, displaying non-static only.
