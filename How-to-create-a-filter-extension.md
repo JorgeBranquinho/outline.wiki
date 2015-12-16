@@ -1,4 +1,4 @@
-## How to create a new filter## 
+## How to create a new filter
 
 To create a new filter, it is necessary to implement the filter interface, named "OutlineFilter".
 The class implementing such interface will be composed by at least 3 methods: showMethodFilter, showFieldFilter, showClassFilter.
