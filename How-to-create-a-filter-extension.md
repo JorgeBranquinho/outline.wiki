@@ -36,9 +36,15 @@ In this class, named “Example”, the first method implemented is “showMetho
 The second method has a similar behaviour checking if the field is static, displaying non-static only.
 The last method returns true, displaying all the classes in the outline. 
 Note: all fields and methods are contained in a class, if that class is a nested class and the outline is defined to show such class, than the outer class will inherit all its methods and fields. If the class as no outer class, that is if it’s not nested type,  than the name of the class by will surrounded by parenthesis, as shown in the example bellow: 
+
+
 ![](http://s8.postimg.org/d7lykoxh1/image.png)
+
+
 ![](http://s27.postimg.org/5ef2tqkbn/image.png)
    
+
+
 The name field in the extension will be the name for the filter:
 ![](http://s4.postimg.org/z66v8c1q5/image.png)
 
