@@ -6,6 +6,14 @@ The method **setIcon**, is where the user can choose which image to set the icon
 
 ### How do they work? ###
 
+Before implementing the interface, one must first setup the extension point.
+![](http://s21.postimg.org/x7vne6s53/extension.png)
+
+As we can see in the image above, this extension point has 3 attributes that must be filled before proceding.
+
+* The first, imgpath, is the path where all the images to be used are located.
+* The second attribute, is simply the class that is going to implement the interface.
+* The third and final attribute, the name of the one using the extension, purely for flare, and also to help identifying the user.
 The method **getType** is supposed to return one of the 3 possible choices in the "_OutlineType_" **Enum Class**, available to use.
 By doing this there is no need to cast the object because, we will already know what type it is going to be (e.g. **Class**, **Method**, **Field**).
 
