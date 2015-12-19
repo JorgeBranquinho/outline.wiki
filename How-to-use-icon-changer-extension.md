@@ -10,9 +10,28 @@ The method **getType** is supposed to return one of the 3 possible choices in th
 By doing this there is no need to cast the object because, we will already know what type it is going to be (e.g. **Class**, **Method**, **Field**).
 
 The method **setIcon** receives an "_OutlineLookup_" object as its argument. This is the **interface** implemented by the following classes: **OutlineClass**, **OutlineMethod**, **OutlineField**.
-As such, the user can use the "_OutlineLookup_" object to set one or more requirements before applying the icon change (see example below), or the user may simply choose to change the icon. This is shown in the example below.
+As such, the user can use the "_OutlineLookup_" object to set one or more requirements before applying the icon change (see example below), or the user may simply choose to change the icon. To do this, the user must call the method **setImgPath**, and pass the new images name as an argument. This is shown in the example below.
 
 ### Example ###
 
 <pre><code class='haxe'>
+public class Test implements OutlineIcon{
+
+	@Override
+	public OutlineType getType() {
+		return OutlineType.METHOD;
+	}
+
+	@Override
+	public boolean setIcon(OutlineLookup o) {
+		
+		
+		if(o.isPublic()){
+			o.setImgPath("enum_obj.gif");
+		}
+			
+		return true;
+	}
+
+}
 </code></pre>
