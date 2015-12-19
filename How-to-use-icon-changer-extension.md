@@ -40,4 +40,4 @@ Following the example above, we can see that using the **getType** method, our u
 In the **setIcon** method, we can see that in this particular case, only methods that are **public** are going to have their icon changed. 
 
 ### Results ###
-![]http://s23.postimg.org/m9moknqh7/old.png()
+![](http://s23.postimg.org/m9moknqh7/old.png)
