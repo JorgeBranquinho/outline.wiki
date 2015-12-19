@@ -63,6 +63,7 @@ After the change:
 ### Conclusion ###
 
 That's all you really need to know in order to use this extension point!
+
 For more detailed requirements such as, image size, see the aditional documentation on the extension point.
 
 Thank you!
