@@ -27,7 +27,7 @@ public class Test implements OutlineIcon{
 		
 		
 		if(o.isPublic()){
-			o.setImgPath("enum_obj.gif");
+			o.setImgPath("new_public_m.gif");
 		}
 			
 		return true;
@@ -35,3 +35,6 @@ public class Test implements OutlineIcon{
 
 }
 </code></pre>
+
+Following the example above, we can see that using the **getType** method, our user defined that only "_OutlineLookup_" objects will have their icon changed.
+In the **setIcon** method, we can see that in this particular case, only methods that are **public** are going to have their icon changed. 
