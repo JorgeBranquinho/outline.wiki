@@ -6,5 +6,5 @@ The method **setIcon**, is where the user can choose which image to set the icon
 
 ### How do they work? ###
 
-The method **getType** is supposed to return one of the 3 possible choices in the "_OutlineType_"  *Enum Class *, available to use.
+The method **getType** is supposed to return one of the 3 possible choices in the "_OutlineType_" **Enum Class**, available to use.
 By doing this there is no need to cast the object because, we will already know what type it is going to be (e.g. **Class**, **Method**, **Field**).
