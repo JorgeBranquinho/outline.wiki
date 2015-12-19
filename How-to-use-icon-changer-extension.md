@@ -42,7 +42,9 @@ In the **setIcon** method, we can see that in this particular case, only methods
 ### Results ###
 
 Before the public method's icon was changed:
+
 ![](http://s23.postimg.org/m9moknqh7/old.png)
 
 After the change:
+
 ![](http://s30.postimg.org/5wm4ll375/new.png)
