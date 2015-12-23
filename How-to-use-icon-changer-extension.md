@@ -19,6 +19,7 @@ As we can see in the image above, this extension point has 3 attributes that mus
 ##### The Methods: #####
 The method **getType** is supposed to return one of the 3 possible choices in the "_OutlineType_" **Enum Class**, available to use.
 By doing this there is no need to cast the object because, we will already know what type it is going to be (e.g. **Class**, **Method**, **Field**).
+
 **WARNINIG:** This Method cannot return null!
 
 The method **setIcon** receives an "_OutlineLookup_" object as its argument. This is the **interface** implemented by the following classes: **OutlineClass**, **OutlineMethod**, **OutlineField**.
