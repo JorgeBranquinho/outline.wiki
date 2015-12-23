@@ -75,34 +75,38 @@ Thank you!
 
 **OutlineLookup interface**
 
-* public String getName();
-	
-* public OutlineClass getParent();
+Returns the name of the Outline Object currently being used.
+* getName();
 
-* public boolean isStatic();
+Returns the parent Class of the Outline Object currently being used.	
+* getParent();
+
+The next methods help check properties of the Outline Objects being used.
+They either return true if the Object holds such property, or false in case it doesn't have it.
+* isStatic();
 	
-* public boolean isFinal();
+* isFinal();
 	
-* public boolean isInterface();
+* isInterface();
 	
-* public boolean isAbstract();
+* isAbstract();
 	
-* public boolean isEnum();
+* isEnum();
 	
-* public boolean isInner();
+* isInner();
 	
-* public boolean isAnon();
+* isAnon();
 	
-* public boolean isConstant();
+* isConstant();
 	
-* public boolean isConstructor();
+* isConstructor();
 	
-* public boolean isSynchronized();
+* isSynchronized();
 	
-* public boolean isPckgprivate();
+* isPckgprivate();
 	
-* public boolean isPrivate();
+* isPrivate();
 	
-* public boolean isProtected();
+*isProtected();
 	
-* public boolean isPublic();
+*isPublic();
