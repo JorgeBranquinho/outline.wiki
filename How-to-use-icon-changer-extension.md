@@ -70,3 +70,39 @@ That's all you really need to know in order to use this extension point!
 For more detailed requirements such as, image size, see the aditional documentation on the extension point.
 
 Thank you!
+
+### Appendix ###
+
+**OutlineLookup interface**
+
+* public String getName();
+	
+* public OutlineClass getParent();
+
+* public boolean isStatic();
+	
+* public boolean isFinal();
+	
+* public boolean isInterface();
+	
+* public boolean isAbstract();
+	
+* public boolean isEnum();
+	
+* public boolean isInner();
+	
+* public boolean isAnon();
+	
+* public boolean isConstant();
+	
+* public boolean isConstructor();
+	
+* public boolean isSynchronized();
+	
+* public boolean isPckgprivate();
+	
+* public boolean isPrivate();
+	
+* public boolean isProtected();
+	
+* public boolean isPublic();
